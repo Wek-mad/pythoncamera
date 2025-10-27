@@ -1,0 +1,24 @@
+# FFmpeg-based Package Recorder Requirements
+# No OpenCV dependency - uses pure FFmpeg for video processing
+
+# Core dependencies
+numpy>=1.21.0
+pillow>=9.0.0
+pyzbar>=0.1.8
+customtkinter>=5.2.0
+qrcode[pil]>=7.0.0
+
+# System requirements (install separately):
+# - FFmpeg (must be installed and available in PATH)
+#   - macOS: brew install ffmpeg
+#   - Ubuntu: sudo apt install ffmpeg
+#   - Windows: Download from https://ffmpeg.org/download.html
+
+
+
+
+
+
+
+
+

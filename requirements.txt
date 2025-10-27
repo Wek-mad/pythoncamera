@@ -1,0 +1,7 @@
+opencv-python>=4.8.0
+pyzbar>=0.1.8
+pillow>=9.0.0
+numpy>=1.21.0
+qrcode[pil]>=7.0.0
+customtkinter>=5.2.0
+tkinter-tooltip>=2.1.0 
